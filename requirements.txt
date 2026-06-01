@@ -1,0 +1,22 @@
+# =============================================================================
+# DEPENDENCIAS - Semana 1: Arquitectura y UI
+# Clasificador de Papas Nativas Peruanas
+# =============================================================================
+
+# Framework principal para la interfaz web
+streamlit>=1.30.0
+
+# Integración WebRTC para captura de video en tiempo real
+streamlit-webrtc>=0.47.0
+
+# Procesamiento de imágenes (manejo de formatos, redimensionamiento)
+Pillow>=10.0.0
+
+# OpenCV headless (sin GUI, optimizado para servidores)
+opencv-python-headless>=4.8.0
+
+# Operaciones numéricas y manejo de arrays
+numpy>=1.24.0
+
+# Librería PyAV para manejo de frames de video (requerida por streamlit-webrtc)
+av>=11.0.0

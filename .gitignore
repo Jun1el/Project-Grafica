@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Entornos virtuales
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Streamlit (Caché y configuraciones locales)
+.streamlit/config.toml
+.streamlit/secrets.toml
+.streamlit/static/
+
+# Variables de entorno y credenciales (¡Muy importante!)
+.env
+.flaskenv
+*.secret
+credentials.json
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDEs y editores de código
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
